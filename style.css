@@ -1,0 +1,111 @@
+/* ============================================================
+   Basic portfolio styling
+   ============================================================ */
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #2a2a2a;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.5;
+
+  /* Dynamic-looking (but stationary) background inspired by The Wave, Arizona —
+     thin, imperfect, hand-drawn-feeling squiggly lines echoing sandstone
+     erosion bands, in a light, quiet gray palette so it stays in the background. */
+  background-color: #f7f6f4;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='600'%20viewBox='0%200%20600%20600'%3E%3Cpath%20d='M-20,40%20C40,15%2080,65%20130,35%20C180,5%20220,55%20270,30%20C320,8%20360,60%20410,38%20C460,18%20500,58%20560,32%20C590,20%20610,42%20620,35'%20fill='none'%20stroke='%23e9e7e2'%20stroke-width='1.2'/%3E%3Cpath%20d='M-20,95%20C30,120%2075,75%20120,105%20C165,132%20210,80%20260,100%20C310,122%20350,78%20400,102%20C450,124%20495,82%20545,100%20C580,112%20605,90%20620,100'%20fill='none'%20stroke='%23eeece8'%20stroke-width='1'/%3E%3Cpath%20d='M-20,165%20C35,140%2085,190%20135,155%20C185,120%20225,175%20275,150%20C325,124%20370,178%20420,152%20C470,128%20510,172%20560,148%20C590,134%20608,158%20620,150'%20fill='none'%20stroke='%23e2ded8'%20stroke-width='1.4'/%3E%3Cpath%20d='M-20,230%20C30,255%2078,205%20125,238%20C172,270%20215,215%20265,240%20C315,264%20355,212%20405,236%20C455,260%20495,218%20545,235%20C580,247%20602,225%20620,235'%20fill='none'%20stroke='%23f0eeea'%20stroke-width='1'/%3E%3Cpath%20d='M-20,300%20C35,275%2085,325%20135,290%20C185,255%20225,310%20275,285%20C325,260%20370,312%20420,288%20C470,264%20510,306%20560,284%20C590,270%20608,292%20620,285'%20fill='none'%20stroke='%23e6e3dd'%20stroke-width='1.3'/%3E%3Cpath%20d='M-20,365%20C30,390%2078,340%20125,372%20C172,404%20215,350%20265,375%20C315,398%20355,346%20405,370%20C455,394%20495,352%20545,370%20C580,382%20602,360%20620,370'%20fill='none'%20stroke='%23ece9e4'%20stroke-width='1'/%3E%3Cpath%20d='M-20,430%20C35,405%2085,455%20135,420%20C185,385%20225,438%20275,414%20C325,390%20370,442%20420,418%20C470,394%20510,436%20560,414%20C590,400%20608,422%20620,415'%20fill='none'%20stroke='%23e1ddd6'%20stroke-width='1.4'/%3E%3Cpath%20d='M-20,500%20C30,525%2078,475%20125,507%20C172,539%20215,485%20265,510%20C315,533%20355,481%20405,505%20C455,529%20495,487%20545,505%20C580,517%20602,495%20620,505'%20fill='none'%20stroke='%23efede9'%20stroke-width='1'/%3E%3Cpath%20d='M-20,565%20C35,540%2085,590%20135,555%20C185,520%20225,573%20275,548%20C325,524%20370,576%20420,552%20C470,528%20510,570%20560,548%20C590,534%20608,556%20620,550'%20fill='none'%20stroke='%23e6e2db'%20stroke-width='1.2'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 600px 600px;
+  background-position: 0 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+/* Headers centered in line with the page */
+h1,
+h2 {
+  text-align: center;
+}
+
+/* Site title (h1) is 2pt larger than section titles (h2) */
+h2 {
+  font-size: 16pt;
+}
+
+h1 {
+  font-size: 54pt;
+}
+
+header p {
+  text-align: center;
+  font-style: italic;
+  color: #4a4a4a;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* Neutralized cyan palette — muted, natural teal tones, one per project.
+   Desaturated so they sit comfortably against the warm sandstone background
+   instead of competing with it. */
+.project:nth-child(1) {
+  background-color: #DCE8E2; /* soft sage-cyan */
+  border-top: 6px solid #8FB3A6;
+}
+
+.project:nth-child(2) {
+  background-color: #A9C4B8; /* muted mid teal */
+  border-top: 6px solid #5C8677;
+}
+
+.project:nth-child(3) {
+  background-color: #6F9284; /* deep muted teal */
+  border-top: 6px solid #2F4F44;
+}
+
+.meta {
+  text-align: center;
+  color: #777;
+  font-size: 10pt;
+}
+
+figure {
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+figure img,
+figure video {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 9pt;
+  color: #666;
+  margin-top: 4px;
+}
+
+footer {
+  text-align: center;
+  font-size: 10pt;
+  color: #4a4a4a;
+  margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
